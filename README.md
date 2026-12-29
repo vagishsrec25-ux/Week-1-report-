@@ -26,3 +26,18 @@ Domain: AI & Data Intelligence
 
 To develop fundamental Python programming,
 logical thinking and problem-solving skills.
+Challenge 61 – Week 1
+
+Python Programming Exercises
+
+This repository contains five Python exercises based on conditional statements and loops.
+
+Topics covered
+
+- If, elif and else
+- For loops
+- While loops
+- Conditional logic
+- Basic Python programming
+
+Submitted as part of Week 1 activities.
